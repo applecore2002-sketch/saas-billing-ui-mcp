@@ -1,0 +1,10 @@
+{
+  "name": "saas-billing-ui-mcp",
+  "version": "1.0.0",
+  "description": "24 production SaaS billing & edge-case UI flows (React TSX + Tailwind HTML) via Streamable HTTP MCP",
+  "mcpServers": {
+    "saas-billing-ui": {
+      "httpUrl": "https://locafact.com/ui-mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.applecore2002-sketch/saas-billing-ui-mcp",
+  "title": "LocaFact SaaS Billing UI MCP",
+  "description": "24 production SaaS billing & edge-case UI flows (checkout timeouts, dunning, proration, retention, invoices) in React TSX + Tailwind HTML.",
+  "version": "1.0.0",
+  "websiteUrl": "https://locafact.com/ui",
+  "repository": {
+    "url": "https://github.com/applecore2002-sketch/saas-billing-ui-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://locafact.com/ui-mcp"
+    }
+  ]
+}

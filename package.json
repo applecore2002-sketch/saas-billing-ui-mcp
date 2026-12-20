@@ -1,0 +1,29 @@
+{
+  "name": "saas-billing-ui-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for 24 production SaaS billing & edge-case UI flows (checkout resilience, dunning banners, proration modals, cancel retention, invoices) — React TSX + Tailwind HTML.",
+  "type": "module",
+  "bin": {
+    "saas-billing-ui-mcp": "./index.mjs"
+  },
+  "main": "index.mjs",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "saas-billing",
+    "ui-components",
+    "tailwind",
+    "react",
+    "stripe-ui",
+    "creem-ui",
+    "dunning"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/applecore2002-sketch/saas-billing-ui-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
