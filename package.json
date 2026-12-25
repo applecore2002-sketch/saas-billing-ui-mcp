@@ -1,5 +1,6 @@
 {
   "name": "saas-billing-ui-mcp",
+  "mcpName": "io.github.applecore2002-sketch/saas-billing-ui-mcp",
   "version": "1.0.0",
   "description": "MCP Server for 24 production SaaS billing & edge-case UI flows (checkout resilience, dunning banners, proration modals, cancel retention, invoices) — React TSX + Tailwind HTML.",
   "type": "module",
@@ -7,7 +8,11 @@
     "saas-billing-ui-mcp": "./index.mjs"
   },
   "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
   "license": "MIT",
+  "homepage": "https://locafact.com/ui",
   "keywords": [
     "mcp",
     "model-context-protocol",
