@@ -9,6 +9,7 @@
   },
   "main": "index.mjs",
   "scripts": {
+    "build": "node --check index.mjs",
     "start": "node index.mjs"
   },
   "license": "MIT",
