@@ -1,5 +1,7 @@
 # LocaFact SaaS Billing UI MCP
 
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-applecore2002-sketch-saas-billing-ui-mcp-82ca5846/badge.svg)](https://www.tensorblock.co/mcp/servers/github-applecore2002-sketch-saas-billing-ui-mcp-82ca5846)
 
 Production-grade **SaaS billing, subscription & payment edge-case UI flows** (React TSX + Tailwind HTML, zero external UI library dependencies) served directly to **Claude Desktop, Claude Code, Cursor, Windsurf, and MCP clients** via Streamable HTTP MCP or local stdio bridge.
